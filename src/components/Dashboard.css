@@ -1,0 +1,79 @@
+/* Dashboard.css - styles specific to student dashboard layout */
+.dashboard-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #002b5b;
+  color: white;
+  padding: 12px 20px;
+}
+
+.brand { margin: 0; }
+
+.nav-center button,
+.nav-right button {
+  margin-left: 8px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.nav-center button:hover,
+.nav-right button:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.nav-right .btn-logout {
+  background: #ffd700;
+  color: #002b5b;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* main content */
+.dashboard-main {
+  padding: 24px;
+  background: #f8fafc;
+  flex: 1;
+}
+
+/* generic section */
+.section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+}
+
+.tabs button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #e6edf3;
+  background: #fff;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #002b5b;
+  color: white;
+  border-color: #002b5b;
+}
+
+.question-card, .note-card, .paper-item {
+  padding: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.question-card:last-child, .note-card:last-child { border-bottom: none; }
