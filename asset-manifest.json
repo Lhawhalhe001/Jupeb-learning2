@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Jupeb-learning2/static/css/main.f01aeee2.css",
+    "main.js": "/Jupeb-learning2/static/js/main.8b4a6a89.js",
+    "index.html": "/Jupeb-learning2/index.html",
+    "main.f01aeee2.css.map": "/Jupeb-learning2/static/css/main.f01aeee2.css.map",
+    "main.8b4a6a89.js.map": "/Jupeb-learning2/static/js/main.8b4a6a89.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f01aeee2.css",
+    "static/js/main.8b4a6a89.js"
+  ]
+}
